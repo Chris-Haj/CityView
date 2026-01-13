@@ -1,0 +1,100 @@
+.elementor-kit-6996{--e-global-color-primary:#6EC1E4;--e-global-color-secondary:#54595F;--e-global-color-text:#7A7A7A;--e-global-color-accent:#61CE70;--e-global-color-765cda8:#F0E7C2;--e-global-color-c56765a:#944130;--e-global-color-3a1c209d:#4054B2;--e-global-color-70503f54:#23A455;--e-global-color-7f6cae5e:#000;--e-global-color-a7352ee:#FFF;--e-global-color-1173265:#86E5FF;--e-global-color-2dc78da:#E5BA73;--e-global-typography-primary-font-family:"Roboto";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Roboto Slab";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;--e-global-typography-2af2873-font-family:"amere arabic";--e-global-typography-2af2873-font-size:7px;--e-global-typography-afc9d61-font-family:"amere arabic";--e-global-typography-afc9d61-font-size:31px;--e-global-typography-1a5516d-font-family:"Cairo";--e-global-typography-1a5516d-font-size:40px;--e-global-typography-1a5516d-font-weight:400;--e-global-typography-d1375c8-font-family:"Droid Arabic Naskh";font-family:"Cairo", Sans-serif;font-size:18px;}.elementor-kit-6996 e-page-transition{background-color:#FFBC7D;}.elementor-kit-6996 a{font-family:"Cairo", Sans-serif;font-size:20px;}.elementor-kit-6996 h1{font-family:"Cairo", Sans-serif;font-size:18px;}.elementor-kit-6996 h2{font-family:"Cairo", Sans-serif;font-size:35px;}.elementor-kit-6996 h4{font-family:"Cairo", Sans-serif;font-size:18px;}.elementor-kit-6996 h5{font-family:"Cairo", Sans-serif;font-size:17px;}.elementor-kit-6996 h6{font-family:"Cairo", Sans-serif;font-size:17px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){margin-block-end:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}.site-header .site-branding{flex-direction:column;align-items:stretch;}.site-header{padding-inline-end:0px;padding-inline-start:0px;}.site-footer .site-branding{flex-direction:column;align-items:stretch;}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start custom CSS *//*Auto Floating Shapes*/
+.auto-moving1{
+    animation: linear 20s animationFramesOne infinite;
+}
+.auto-moving2{
+    animation: linear 20s animationFramesTwo infinite;
+}
+.auto-moving3{
+    animation: linear 20s animationFramesThree infinite;
+}
+.auto-moving4{
+    animation: linear 20s animationFramesFour infinite;
+}
+.auto-moving5{
+    animation: linear 20s animationFramesFive infinite;
+}
+@keyframes animationFramesOne {
+    0% {
+        transform: translate(0px, 0px) rotate(0deg);
+    }
+    20% {
+        transform: translate(73px, -1px) rotate(36deg);
+    }
+    40% {
+        transform: translate(141px, 72px) rotate(72deg);
+    }
+    60% {
+        transform: translate(83px, 122px) rotate(108deg);
+    }
+    80% {
+        transform: translate(-40px, 72px) rotate(144deg);
+    }
+    100% {
+        transform: translate(0px, 0px) rotate(0deg);
+    }
+}
+@keyframes animationFramesTwo {
+    0% {
+        transform: translate(0px, 0px) rotate(0deg) scale(1);
+    }
+    20% {
+        transform: translate(73px, -1px) rotate(36deg) scale(0.9);
+    }
+    40% {
+        transform: translate(141px, 72px) rotate(72deg) scale(1);
+    }
+    60% {
+        transform: translate(83px, 122px) rotate(108deg) scale(1.2);
+    }
+    80% {
+        transform: translate(-40px, 72px) rotate(144deg) scale(1.1);
+    }
+    100% {
+        transform: translate(0px, 0px) rotate(0deg) scale(1);
+    }
+}
+@keyframes animationFramesThree {
+    0% {
+        transform: translate(165px, -179px);
+    }
+    100% {
+        transform: translate(-346px, 617px);
+    }
+}
+@keyframes animationFramesFour {
+    0% {
+        transform: translate(-300px, 151px) rotate(0deg);
+    }
+    100% {
+        transform: translate(251px, -200px) rotate(180deg);
+    }
+}
+@keyframes animationFramesFive {
+    0% {
+        transform: translate(61px, -99px) rotate(0deg);
+    }
+    21% {
+        transform: translate(4px, -190px) rotate(38deg);
+    }
+    41% {
+        transform: translate(-139px, -200px) rotate(74deg);
+    }
+    60% {
+        transform: translate(-263px, -164px) rotate(108deg);
+    }
+    80% {
+        transform: translate(-195px, -49px) rotate(144deg);
+    }
+    100% {
+        transform: translate(-1px, 0px) rotate(180deg);
+    }
+}/* End custom CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'amere arabic';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('https://lavender-aardvark-858987.hostingersite.com/wp-content/uploads/2023/01/Amiri-Bold.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */
