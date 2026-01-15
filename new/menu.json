@@ -1,0 +1,1713 @@
+[
+    {
+        "id": "brunch",
+        "time": "12:00-13:00",
+        "name": {
+            "en": "Brunch",
+            "ar": "برانش",
+            "he": "בראנץ"
+        },
+        "items": [
+            {
+                "id": "shakshuka_feta",
+                "name": {
+                    "en": "Shakshuka with Feta Cheese & Olive Oil",
+                    "ar": "شكشوكة",
+                    "he": "שקשוקה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "مع جبنة فيتا وزيت الزيتون",
+                    "he": "עם גבינת פטה ושמן זית"
+                },
+                "price": {
+                    "amount": 65
+                }
+            },
+            {
+                "id": "hummus_falafel",
+                "name": {
+                    "en": "Hummus & Falafel",
+                    "ar": "حمص مع فلافل",
+                    "he": "חומוס ופלאפל"
+                },
+                "description": {
+                    "en": "With small Arabic salad & pickles",
+                    "ar": "يقدم مع سلطة عربية ومخلل",
+                    "he": "מוגש עם סלט ערבי אישי וחמוציות"
+                },
+                "price": {
+                    "amount": 55
+                }
+            },
+            {
+                "id": "hummus_meat",
+                "name": {
+                    "en": "Hummus with Meat",
+                    "ar": "حمص مع لحمة",
+                    "he": "חומוס מוגש עם בשר"
+                },
+                "description": {
+                    "en": "Homemade hummus with minced beef fillet & sumac",
+                    "ar": "حمص حب ممزوج بالطحينية والليمون مع لحمة فيليه مقلية",
+                    "he": "גרגרי חומוס מבושלים, נתחי פילה בשר מזוגגים בחמאה, שמן זית וצנוברים"
+                },
+                "price": {
+                    "amount": 89
+                }
+            },
+            {
+                "id": "manakeesh",
+                "name": {
+                    "en": "Manakeesh",
+                    "ar": "منقوشة",
+                    "he": "מנקיש"
+                },
+                "description": {
+                    "en": "Za’tar, white cheese or za’tar & cheese. Served with labaneh, tomatoes & green olives",
+                    "ar": "منقوشة زعتر أو جبنة بيضاء مخبوزة بالطابون. تقدم مع لبنة، بندورة وزيتون",
+                    "he": "אפוי טרי, בחר את האהוב עליך: זעתר, גבינה לבנה או זעתר וגבינה. מוגש עם עגבניות וזיתים"
+                },
+                "price": {
+                    "amount": 47
+                }
+            },
+            {
+                "id": "omelet",
+                "name": {
+                    "en": "Omelet",
+                    "ar": "عجة",
+                    "he": "חביתה"
+                },
+                "description": {
+                    "en": "Cheese, mushroom, parsley or onions. Served with small salad & pickles",
+                    "ar": "حسب الرغبة (جبنة، بقدونس، بصل، مشروم) أو سادة، تقدم مع سلطة فردية ومخلل",
+                    "he": "רגיל, או בחר את התוספים שלך: גבינה, פטריות, פטרוזיליה או בצל. מוגש עם סלט קטן וחמוצים"
+                },
+                "price": {
+                    "amount": 43
+                }
+            }
+        ]
+    },
+    {
+        "id": "appetizers",
+        "time": null,
+        "name": {
+            "en": "Appetizers",
+            "ar": "بدايات السعادة",
+            "he": "פתיחת תאבון"
+        },
+        "items": [
+            {
+                "id": "homemade_focaccia",
+                "name": {
+                    "en": "Homemade Focaccia (Vegan)",
+                    "ar": "فوكاتشا بالأعشاب (نباتي)",
+                    "he": "פוקאצה עשבי תיבול (טבעוני)"
+                },
+                "description": {
+                    "en": "Baked hot from our tabun oven, served with various dips",
+                    "ar": "مخبوزة بالطابون بجانب صوصات بيتية",
+                    "he": "אפויה בטאבון הביתי לצד מטבלים"
+                },
+                "price": {
+                    "amount": 29
+                }
+            },
+            {
+                "id": "homemade_hummus",
+                "name": {
+                    "en": "Homemade Hummus (Vegan)",
+                    "ar": "حمص (نباتي)",
+                    "he": "חומוס ביתי (טבעוני)"
+                },
+                "description": {
+                    "en": "Chickpeas blended with tahini, whole chickpeas, Jerusalem da’a, olive oil, parsley & sumac",
+                    "ar": "حمص حب مطحون مع الطحينة، يقدم مع حمص حب، الدقة المقدسية، بقدونس وسماق",
+                    "he": "גרגרי חומוס מבושלים, טחונים עם טחינה ולימון. מוגש עם גרגרי חומוס, תטבילה, פטרוזיליה ושמן זית וסומק"
+                },
+                "price": {
+                    "amount": 42
+                }
+            },
+            {
+                "id": "fried_kibbeh",
+                "name": {
+                    "en": "Fried Kibbeh",
+                    "ar": "كبة مقلية",
+                    "he": "קובה מאקלייה"
+                },
+                "description": {
+                    "en": "Fried burghul dough stuffed with minced meat, served on lentil salad with tahini",
+                    "ar": "عجينة البرغل المقلية المحشوة باللحم المفروم والبصل والبهارات، تقدم مع سلطة العدس الأسود وطحينة",
+                    "he": "בצק בורגול ממולא בבשר טחון, בצל ובהרט, מטוגן. על מצע סלט עדשים שחורות"
+                },
+                "price": {
+                    "amount": 75
+                }
+            },
+            {
+                "id": "fried_zahra",
+                "name": {
+                    "en": "Fried Zahra (Vegan)",
+                    "ar": "زهرة بالطحينة (نباتي)",
+                    "he": "זאהרה מאקלייה (טבעוני)"
+                },
+                "description": {
+                    "en": "Fried cauliflower marinated in lemon & cumin, served on tahini with amba & garlic",
+                    "ar": "زهرة مقلية متبلة بعصير الليمون والكمون، تقدم مع طحينة وبندورة مطحونة بالثوم",
+                    "he": "פרחי כרובית, מטוגנת קלות, מתובלת בלימון. על מצע טחינה – עגבניות מרוסקות, שום ועמבה"
+                },
+                "price": {
+                    "amount": 53
+                }
+            }
+        ]
+    },
+    {
+        "id": "salads",
+        "time": null,
+        "name": {
+            "en": "Salads",
+            "ar": "مروجنا الخضراء",
+            "he": "סלטים ירוקים"
+        },
+        "items": [
+            {
+                "id": "city_view_temptation",
+                "name": {
+                    "en": "City View Temptation",
+                    "ar": "سلطة سيتي فيو",
+                    "he": "הפיתוי של סיטי ויו"
+                },
+                "description": {
+                    "en": "Lettuce, avocado, dates, orange, walnuts, cottage cheese & special dressing",
+                    "ar": "تشكيلة من الخس والورقيات، أفوكادو، بندورة كرزية، تمر، شرائح برتقال، جوز، جبنة كوتج وصلصة سيتي فيو الخاصة",
+                    "he": "מגוון חסה ועלי בייבי, אבוקדו, עגבניות שרי, תמרים, פילה תפוזים, אגוזי מלך, גבינת קוטג’, ברוטב מיוחד של סיטי ויו"
+                },
+                "price": {
+                    "amount": 77
+                }
+            },
+            {
+                "id": "tabbouleh",
+                "name": {
+                    "en": "Tabbouleh",
+                    "ar": "تبولة",
+                    "he": "טבולה"
+                },
+                "description": {
+                    "en": "Parsley, tomato, burghul, mint, labaneh, olive oil & lemon",
+                    "ar": "بقدونس مفروم، بصل أحمر وأخضر، بندورة، برغل، نعنع، لبنة، صلصة زيت الزيتون والليمون",
+                    "he": "פטרוזיליה, בצל אדום וירוק, עגבניות, בורגול, נענע, שמן זית וויניגרט לימון"
+                },
+                "price": {
+                    "amount": 57
+                }
+            },
+            {
+                "id": "fattoush",
+                "name": {
+                    "en": "Fattoush",
+                    "ar": "فتوش",
+                    "he": "פאטוש"
+                },
+                "description": {
+                    "en": "Mixed greens, vegetables, pomegranate molasses, Bulgarian cheese & za’atar",
+                    "ar": "تشكيلة من الخس والورقيات، خيار، بندورة، بصل أحمر وأخضر، دبس رمان، جبنة بلغارية وزعتر",
+                    "he": "מגוון חסה ועלי בייבי, מלפפונים, עגבניות, בצל אדום וירוק, מולסה של רימונים, גבינה בולגרית מגורדת וזעתר"
+                },
+                "price": {
+                    "amount": 69
+                }
+            }
+        ]
+    },
+    {
+        "id": "from_our_hot_tabun",
+        "time": null,
+        "name": {
+            "en": "From Our Hot Tabun",
+            "ar": "من الطابون البيتي",
+            "he": "האש הגלויה"
+        },
+        "items": [
+            {
+                "id": "baked_fish_tabun",
+                "name": {
+                    "en": "Baked Fish in Tabun",
+                    "ar": "سمكة بالطابون",
+                    "he": "דג בשיזוף"
+                },
+                "description": {
+                    "en": "Whole sea bass baked in tabun with grilled vegetables",
+                    "ar": "سمكة لبراك مشوية بالطابون مع خضار مشوية، تقدم مع صلصة زبدة البندورة",
+                    "he": "לברק שלם אפוי בטאבון, לצד ירקות ושום קונפי. מוגש ברוטב חמאת עגבניות ולימון"
+                },
+                "price": {
+                    "amount": 156
+                }
+            },
+            {
+                "id": "kebab_halabi",
+                "name": {
+                    "en": "Kebab Halabi",
+                    "ar": "كباب حلبي",
+                    "he": "קבב האלבי (פיקנטי)"
+                },
+                "description": {
+                    "en": "Grilled lamb kebab baked in dough, served with tahini & yogurt",
+                    "ar": "كباب عبور مشوي مع صلصة البندورة المتبلة وثوم وأوراق الريحان مغطى بالعجين ومخبوز بالطابون يقدم مع اللبن والطحينة",
+                    "he": "קבב טלה על האש, על מצע עגבניות שרופות, שום, בזיליקום וחאריסה, מכוסה בבצק ואפוי בטאבון לצד טחינה ויוגורט"
+                },
+                "price": {
+                    "amount": 125
+                }
+            },
+            {
+                "id": "chicken_musakhan",
+                "name": {
+                    "en": "Chicken Musakhan",
+                    "ar": "مسخن الدجاج",
+                    "he": "מוחמר עוף"
+                },
+                "description": {
+                    "en": "Tabun-baked dough with onions, sumac & chicken",
+                    "ar": "عجينة مغطاة بالبصل والسماق والبهارات مخبوزة بالطابون ومزينة بالأوراق الخضراء وبندورة مهروسة وطحينة ومكسرات",
+                    "he": "בצק עם בצל מאודה, סומאק, בהרט וכרעי עוף, אפוי בטאבון. מקושט בטחינה, עגבניות מרוסקות, פיצוחים ועלים ירוקים"
+                },
+                "price": {
+                    "amount": 105
+                }
+            },
+            {
+                "id": "sfiha_bil_jibne",
+                "name": {
+                    "en": "Sfiha Bil-Jibne (Vegetarian)",
+                    "ar": "صفيحة بالجبنة",
+                    "he": "ספיחה גיבנה"
+                },
+                "description": {
+                    "en": "Cheese-stuffed dough baked in tabun",
+                    "ar": "عجينة محشوة بالجبن وأوراق الزعتر ومخبوزة بالطابون، يقدم مع الزيتون المكبوس ومخلل الخيار",
+                    "he": "בצק ממולא בתערובת גבינות מוצרלה, ג’יבנה ועלי זעתר. אפוי בטאבון. לצד זיתים ומלפפוני קורנישון"
+                },
+                "price": {
+                    "amount": 76
+                }
+            },
+            {
+                "id": "lahmajoon",
+                "name": {
+                    "en": "Lahmajoon",
+                    "ar": "لحم بالعجين",
+                    "he": "לחמעג’ון"
+                },
+                "description": {
+                    "en": "Minced meat dough baked in tabun",
+                    "ar": "عجينة محشوة باللحم المفروم وبصل وبندورة مشوية ودبس الرمان، مخبوزة بالطابون، تقدم مع الطحينة والزيتون والمخلل",
+                    "he": "בצק ממולא בבשר טחון, מתובל עם עגבניות, בצל, בהרט ורכז רימונים, אפוי בטאבון. לצד טחינה, מלפפוני קורנישון וזיתים כבושים"
+                },
+                "price": {
+                    "amount": 82
+                }
+            }
+        ]
+    },
+    {
+        "id": "treasures_of_the_mediterranean",
+        "time": null,
+        "name": {
+            "en": "From the Treasures of the Mediterranean",
+            "ar": "من بحرنا يافا",
+            "he": "מהים של יפו"
+        },
+        "items": [
+            {
+                "id": "jaffa_shrimps",
+                "name": {
+                    "en": "Jaffa Shrimps",
+                    "ar": "قريدس يافا",
+                    "he": "שרימפיס יפואי"
+                },
+                "description": {
+                    "en": "Shrimps cooked in tomato butter sauce",
+                    "ar": "حبات من القريدس مطهوة بالزبدة، ثوم مكبوس، فطر وبازيلاء مع صلصة زبدة البندورة والليمون",
+                    "he": "שרימפ’ס מוקפצים בחמאה, שום קונפי, פטריות שימאגי לבנות, עגבניות לחות ואפונה, ברוטב חמאת עגבניות"
+                },
+                "price": {
+                    "amount": 130
+                }
+            },
+            {
+                "id": "salmon_steak",
+                "name": {
+                    "en": "Salmon Steak",
+                    "ar": "فيلية سلمون",
+                    "he": "פילה סלמון"
+                },
+                "description": {
+                    "en": "Grilled salmon with lemon ginger sauce",
+                    "ar": "مشوي، يقدم على بطاطا حلوة مع العدس والسبانخ وصلصة الليمون والثوم والزنجبيل",
+                    "he": "אפוי בתנור, מוגש ברוטב שום ולימון"
+                },
+                "price": {
+                    "amount": 140
+                }
+            },
+            {
+                "id": "grilled_denise_filet",
+                "name": {
+                    "en": "Grilled Filet of Denise",
+                    "ar": "دينيس فيليه مشوي",
+                    "he": "דג דניס צלוי"
+                },
+                "description": {
+                    "en": "Grilled fish with lemon garlic sauce",
+                    "ar": "مشوي، يقدم على بطاطا حلوة مع العدس والسبانخ وصلصة الليمون والثوم والزنجبيل",
+                    "he": "מוגש עם רוטב לימון ושום"
+                },
+                "price": {
+                    "amount": 145
+                }
+            },
+            {
+                "id": "seafood_combo",
+                "name": {
+                    "en": "Seafood Combo",
+                    "ar": "فواكه البحر",
+                    "he": "פרות ים קומבו"
+                },
+                "description": {
+                    "en": "Fried shrimps & calamari with sauces",
+                    "ar": "شرمز وكلماري مقلي يقدم مع 3 أنواع من الصلصات والليمون الطازج",
+                    "he": "שרימפ’ס וקלאמרי מטוגן, מוגש עם 3 רטבים ולימון"
+                },
+                "price": {
+                    "amount": 180
+                }
+            }
+        ]
+    },
+    {
+        "id": "damascus_gateway",
+        "time": null,
+        "name": {
+            "en": "Damascus Gateway to the Old City",
+            "ar": "زاوية باب العامود",
+            "he": "שער שכם"
+        },
+        "items": [
+            {
+                "id": "stuffed_neck_lamb",
+                "name": {
+                    "en": "Stuffed Neck of Lamb (For 2)",
+                    "ar": "رقبة عبور (وجبة زوجية)",
+                    "he": "צוואר טלה (מנה זוגית)"
+                },
+                "description": {
+                    "en": "Slow cooked lamb neck stuffed with smoked freekeh. Pre-order required",
+                    "ar": "رقبة عبور محشوة بالفريكة المطبوخة والمبهرة بالبهارات الخاصة. تقدم مع خضار مشوية ومكسرات محمصة (طلب مسبق)",
+                    "he": "צוואר טלה בבישול איטי, ממולא בפריקי מעושן ומתובל בבהרט. מקושט עם ירקות מוקפצים ופיצוחים (הזמנה מראש)"
+                },
+                "price": {
+                    "amount": 450
+                }
+            },
+            {
+                "id": "local_lamb_mansaf",
+                "name": {
+                    "en": "Local Lamb Mansaf",
+                    "ar": "منسف خروف بلدي",
+                    "he": "מנסף כבש מקומי"
+                },
+                "description": {
+                    "en": "Traditional lamb mansaf",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 150
+                }
+            },
+            {
+                "id": "stuffed_lamb_shoulder",
+                "name": {
+                    "en": "Stuffed Lamb Shoulder (For 4)",
+                    "ar": "كتف عبور (وجبة لأربع أشخاص)",
+                    "he": "כתף טלה (מנה ל-4 סועדים)"
+                },
+                "description": {
+                    "en": "Slow cooked lamb shoulder stuffed with freekeh. Pre-order required",
+                    "ar": "كتف عبور محشي بالفريكة المطبوخة والمبهر بالبهارات الخاصة. يقدم مع خضار مشوية ومكسرات محمصة (طلب مسبق)",
+                    "he": "כתף טלה בבישול איטי, ממולאת בפריקי מעושן ומתובל בבהרט. מקושט עם ירקות מוקפצים ופיצוחים (הזמנה מראש)"
+                },
+                "price": {
+                    "amount": 698
+                }
+            },
+            {
+                "id": "meat_sajiye",
+                "name": {
+                    "en": "Meat Sajiye (Spicy)",
+                    "ar": "صاجية باللحم (حار)",
+                    "he": "סאג’יה בשר (פיקנטי)"
+                },
+                "description": {
+                    "en": "Fillet meat baked in tabun with tomato, garlic & chili",
+                    "ar": "لحمة فيليه مع فلفل حار، بصل، ثوم وبندورة، مغطاة بالعجين ومخبوزة بالطابون. يقدم مع أرز أبيض",
+                    "he": "נתחי בשר מבושלים עם עגבניות, שום ופלפל חריף, מכוסים בבצק ואפויים בטאבון. מוגש עם אורז לבן"
+                },
+                "price": {
+                    "amount": 128
+                }
+            },
+            {
+                "id": "chicken_stroganoff",
+                "name": {
+                    "en": "Chicken Stroganoff",
+                    "ar": "ستروجانوف دجاج",
+                    "he": "צ’יקן סטרוגנוף"
+                },
+                "description": {
+                    "en": "Chicken cooked with mushrooms, mustard & pickles, served with rice",
+                    "ar": "شرائح الدجاج المطهوة مع الفطر، بصل، خردل وخيار مخلل يقدم مع أرز أبيض",
+                    "he": "רצועות עוף מבושלות עם פטריות, בצל, חרדל ומלפפון חמוץ, מוגש עם אורז לבן"
+                },
+                "price": {
+                    "amount": 105
+                }
+            },
+            {
+                "id": "city_view_burger",
+                "name": {
+                    "en": "City View Beef Burger",
+                    "ar": "برغر سيتي فيو",
+                    "he": "סיטי ויו ביף בורגר"
+                },
+                "description": {
+                    "en": "200g beef fillet burger served with fries",
+                    "ar": "٢٠٠ غم من لحم الفيلية الطازج مع الصوص الخاص بنا، خس، بندورة، بصل ومخلل. يقدم مع بطاطا شيبس",
+                    "he": "200 גרם בשר פילה טרי עם הרוטב המיוחד שלנו, חסה, עגבניה, בצל וחמוצים. מוגש עם צ’יפס"
+                },
+                "price": {
+                    "amount": 77
+                }
+            },
+            {
+                "id": "pasha_asakro",
+                "name": {
+                    "en": "Pasha & Asakro",
+                    "ar": "الباشا وعساكره",
+                    "he": "באשא ועסאכרו"
+                },
+                "description": {
+                    "en": "Meat dumplings cooked in yogurt sauce with fried kibbeh",
+                    "ar": "شيشبرك مطهو بلبن الجميد مع حبات كبة مقلية وزيت الريحان",
+                    "he": "כיסוני בצק ממולאים בבשר טחון, מבושלים ביוגורט צאן עם קובה מטוגנת ושמן בזיליקום"
+                },
+                "price": {
+                    "amount": 118
+                }
+            }
+        ]
+    },
+    {
+        "id": "grill",
+        "time": null,
+        "name": {
+            "en": "From the Grill",
+            "ar": "مشاوي",
+            "he": "מהגריל"
+        },
+        "items": [
+            {
+                "id": "grilled_chicken_breast",
+                "name": {
+                    "en": "Grilled Chicken Breast",
+                    "ar": "صدر دجاج",
+                    "he": "חזה עוף"
+                },
+                "description": {
+                    "en": "Served with mashed potatoes & grilled vegetables",
+                    "ar": "مشوي يقدم مع بطاطا مهروسة وخضار مشوية مع صوص اختياري",
+                    "he": "על הגריל, מוגש עם פירה וירקות מוקפצים לצד רוטב לבחירה"
+                },
+                "price": {
+                    "amount": 93
+                }
+            },
+            {
+                "id": "grilled_lamb_chops",
+                "name": {
+                    "en": "Grilled Lamb Cutlets",
+                    "ar": "أضلاع عبور",
+                    "he": "צלעות טלה"
+                },
+                "description": {
+                    "en": "Served with mashed potatoes & gravy",
+                    "ar": "مشوي يقدم مع بطاطا مهروسة وخضار مشوية بجانب صوص",
+                    "he": "על הגריל, מוגש עם פירה, ירקות מוקפצים וציר בקר"
+                },
+                "price": {
+                    "amount": 184
+                }
+            },
+            {
+                "id": "grilled_beef_fillet",
+                "name": {
+                    "en": "Grilled Beef Fillet",
+                    "ar": "فيلية عجل",
+                    "he": "פילה בקר"
+                },
+                "description": {
+                    "en": "Served with mashed potatoes & gravy",
+                    "ar": "مشوي يقدم مع بطاطا مهروسة وخضار مشوية بجانب صوص",
+                    "he": "על הגריל, מוגש עם פירה, ירקות מוקפצים וציר בקר"
+                },
+                "price": {
+                    "amount": 194
+                }
+            },
+            {
+                "id": "entrecote_steak",
+                "name": {
+                    "en": "Grilled Entrecote Steak",
+                    "ar": "انتيريكوت",
+                    "he": "סטייק אנטרקוט"
+                },
+                "description": {
+                    "en": "Grilled steak served with mashed potatoes",
+                    "ar": "مشوي يقدم مع بطاطا مهروسة وخضار مشوية بجانب صوص",
+                    "he": "על הגריל, מוגש עם פירה, ירקות מוקפצים וציר בקר"
+                },
+                "price": {
+                    "amount": 197
+                }
+            },
+            {
+                "id": "grilled_meat_platter",
+                "name": {
+                    "en": "Grilled Meat Platter",
+                    "ar": "تشكيلة لحوم مشوية",
+                    "he": "פלטת בשרים על האש"
+                },
+                "description": {
+                    "en": "Selection of grilled meats served with sides and sauces",
+                    "ar": "شرائح انتريكوت، أضلاع، كباب ودجاج مع خضار مشوية وبطاطا وصوصات متنوعة",
+                    "he": "נתחי אנטרקוט, צלעות טלה, חזה עוף וקבב עם תוספות ורטבים"
+                },
+                "price": {
+                    "amount": 590
+                }
+            }
+        ]
+    },
+    {
+        "id": "pizzas",
+        "time": null,
+        "name": {
+            "en": "Pizzas",
+            "ar": "بيت النار",
+            "he": "פיצות"
+        },
+        "items": [
+            {
+                "id": "pizza_margherita",
+                "name": {
+                    "en": "Pizza Margherita (Vegetarian)",
+                    "ar": "بيتزا مرجريتا (نباتي)",
+                    "he": "פיצה מרגריטה (צמחוני)"
+                },
+                "description": {
+                    "en": "San Marzano tomatoes, mozzarella, basil & olive oil",
+                    "ar": "عجينة البيتزا مع صوص بندورة السان مرتسانوا وجبنة الموتزاريلا والبارميزان وأوراق الريحان وزيت زيتون",
+                    "he": "בצק פיצה, רוטב עגבניות איטלקי, גבינת מוצרלה ופרמזן, עלי בזיליקום ושמן זית"
+                },
+                "price": {
+                    "amount": 75
+                }
+            },
+            {
+                "id": "pizza_fungi",
+                "name": {
+                    "en": "Pizza Fungi (Vegetarian)",
+                    "ar": "بيتزا فونجي (نباتي)",
+                    "he": "פיצה פונגי (צמחוני)"
+                },
+                "description": {
+                    "en": "San Marzano tomatoes, mozzarella, goat cheese & mixed mushrooms",
+                    "ar": "عجينة البيتزا مع صوص بندورة السان مرتسانوا وفطر بالكماة ومكس فقع وجبنة الموتزاريلا والماعز",
+                    "he": "בצק פיצה, רוטב עגבניות איטלקי, מחית כמהין, גבינת מוצרלה ועיזים מיקס פטריות מוקפצות"
+                },
+                "price": {
+                    "amount": 85
+                }
+            },
+            {
+                "id": "pizza_pepperoni",
+                "name": {
+                    "en": "Pizza Pepperoni",
+                    "ar": "بيتزا باباروني",
+                    "he": "פיצה פפרוני"
+                },
+                "description": {
+                    "en": "Tomato sauce, pepperoni, mozzarella, purple onions & kalamata olives",
+                    "ar": "عجينة البيتزا وصلصة البندورة الإيطالية وجبنة الموتزاريلا الطازجة وقطع الباباروني وزيتون كلاماتا اسود وشرائح بصل أحمر",
+                    "he": "בצק פיצה, רוטב עגבניות איטלקי, פפרוני, בצל סגול, זיתי קלמאטה, גבינת מוצרלה ופרמזן"
+                },
+                "price": {
+                    "amount": 89
+                }
+            }
+        ]
+    },
+    {
+        "id": "italian_cuisine",
+        "time": null,
+        "name": {
+            "en": "Italian Cuisine",
+            "ar": "زاوية ايطالية",
+            "he": "איטליה הקטנה"
+        },
+        "items": [
+            {
+                "id": "pollo_fettuccine",
+                "name": {
+                    "en": "Pollo Fettuccine",
+                    "ar": "فتوتشيني بولو",
+                    "he": "פטוצ’יני פולו"
+                },
+                "description": {
+                    "en": "Chicken strips & mushrooms in cream sauce with parmesan",
+                    "ar": "قطع صدر الدجاج مقلية مع الفطر وباستا، تقدم مع الكريمة وجبنة البارميزان",
+                    "he": "קוביות חזה עוף, מבושלים עם שמנת, פטריות, פטוצ’יני וגבינת פרמזן"
+                },
+                "price": {
+                    "amount": 86
+                }
+            },
+            {
+                "id": "cheese_ravioli",
+                "name": {
+                    "en": "Cheese Ravioli (Vegetarian)",
+                    "ar": "رافيولي بالأجبان (نباتي)",
+                    "he": "רביולי 4 גבינות (צמחוני)"
+                },
+                "description": {
+                    "en": "Four cheese ravioli with mushrooms in cream sauce",
+                    "ar": "باستا محشوة بالجبن ومطهوة مع الفطر، يقدم مع الكريمة وجبنة البارميزان",
+                    "he": "רביולי ממולאים ב-4 סוגי גבינה, מבושלים עם שמנת, פטריות ושמן בזיליקום, מוגש עם פרמזן"
+                },
+                "price": {
+                    "amount": 90
+                }
+            },
+            {
+                "id": "bolognese_lasagna",
+                "name": {
+                    "en": "Bolognese Lasagna",
+                    "ar": "لازانيا بولونيز",
+                    "he": "לזניה בולונז"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 115
+                }
+            }
+        ]
+    },
+    {
+        "id": "childrens_corner",
+        "time": null,
+        "name": {
+            "en": "Children's Corner",
+            "ar": "مينيو الأطفال",
+            "he": "תפריט ילדים"
+        },
+        "items": [
+            {
+                "id": "kids_pizza_margherita",
+                "name": {
+                    "en": "Pizza Margherita",
+                    "ar": "بيتزا مارجريتا",
+                    "he": "פיצה מרגריטה"
+                },
+                "description": {
+                    "en": "One extra topping: corn, olives or mushroom",
+                    "ar": "إضافة حسب الرغبة: ذرة | زيتون | فطر",
+                    "he": "תוספת אחת לבחירה: תירס | זיתים | פטריות"
+                },
+                "price": {
+                    "amount": 51
+                }
+            },
+            {
+                "id": "kids_grilled_chicken",
+                "name": {
+                    "en": "Grilled Chicken Breast with Fries",
+                    "ar": "صدر دجاج مصحوب مع بطاطا مقلية",
+                    "he": "חזה עוף לצד צ’יפס"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 56
+                }
+            },
+            {
+                "id": "plate_french_fries",
+                "name": {
+                    "en": "Plate of French Fries",
+                    "ar": "صحن بطاطا مقلية",
+                    "he": "צ’יפס"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 37
+                }
+            }
+        ]
+    },
+    {
+        "id": "desserts",
+        "time": null,
+        "name": {
+            "en": "Desserts",
+            "ar": "نهايات عسل",
+            "he": "הסוף דבש"
+        },
+        "items": [
+            {
+                "id": "fattoum",
+                "name": {
+                    "en": "Fattoum",
+                    "ar": "فطوم",
+                    "he": "פאטום"
+                },
+                "description": {
+                    "en": "Vanilla parfait, sable biscuit, pistachio, knafeh noodles & toffee sauce",
+                    "ar": "بارفيه فانيلا، بسكويت سابليه، شعر كنافة محمص، فستق حلبي وصوص الكراميل",
+                    "he": "פארפה ווניל, סאבלה תבלינים, שערות קדאיף קלויות, פיסטוק חאלבי ורוטב טופי מלוח"
+                },
+                "price": {
+                    "amount": 56
+                }
+            },
+            {
+                "id": "layali_beirut",
+                "name": {
+                    "en": "Layali Beirut",
+                    "ar": "ليالي بيروت",
+                    "he": "ליאלי בירות"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "عجينة سميد ممزوجة بالمستكة وماء الورد مزينة بالفستق الحلبي وشعر الكنافة المحمص",
+                    "he": "בצק סולת מבושל, פודינג ווניל ומסטיקה, בליווי פיסטוק חאלבי ושערות קדאיף קלויות"
+                },
+                "price": {
+                    "amount": 55
+                }
+            },
+            {
+                "id": "um_ali",
+                "name": {
+                    "en": "Um Ali",
+                    "ar": "أم علي",
+                    "he": "אם עלי"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 56
+                }
+            },
+            {
+                "id": "apple_pie",
+                "name": {
+                    "en": "Apple Pie",
+                    "ar": "فطيرة التفاح",
+                    "he": "פאי תפוחים"
+                },
+                "description": {
+                    "en": "Served with vanilla ice cream",
+                    "ar": "مقدمة مع بوظة الفانيلا",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 55
+                }
+            },
+            {
+                "id": "chocolate_souffle",
+                "name": {
+                    "en": "Chocolate Souffle Alfredo",
+                    "ar": "سوفلية شوكولاتة",
+                    "he": "פאדג שוקולד עם גלידת וניל"
+                },
+                "description": {
+                    "en": "Served with vanilla ice cream",
+                    "ar": "مقدمة مع بوظة الفانيلا",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 55
+                }
+            },
+            {
+                "id": "brownies",
+                "name": {
+                    "en": "Brownies",
+                    "ar": "براونيز",
+                    "he": "בראוניז"
+                },
+                "description": {
+                    "en": "Served with vanilla ice cream",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 43
+                }
+            },
+            {
+                "id": "cheesecake",
+                "name": {
+                    "en": "Cheesecake",
+                    "ar": "تشيز كيك",
+                    "he": "צ’יז קייק"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 47
+                }
+            }
+        ]
+    },
+    {
+        "id": "beverages",
+        "time": null,
+        "name": {
+            "en": "Beverages",
+            "ar": "مشروبات",
+            "he": "משקאות"
+        },
+        "items": [
+            {
+                "id": "mineral_water_large",
+                "name": {
+                    "en": "Mineral Water (Large)",
+                    "ar": "مياه معدنية (كبيرة)",
+                    "he": "מים מינרלים (גדול)"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 17
+                }
+            },
+            {
+                "id": "mineral_water_small",
+                "name": {
+                    "en": "Mineral Water (Small)",
+                    "ar": "مياه معدنية (صغيرة)",
+                    "he": "מים מינרלים (קטן)"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 13
+                }
+            },
+            {
+                "id": "sparkling_water_large",
+                "name": {
+                    "en": "Sparkling Water (Large)",
+                    "ar": "مياه غازية (كبير)",
+                    "he": "מים מוגזים (גדול)"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 22
+                }
+            },
+            {
+                "id": "sparkling_water_small",
+                "name": {
+                    "en": "Sparkling Water (Small)",
+                    "ar": "مياه غازية (صغير)",
+                    "he": "מים מוגזים (קטן)"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 14
+                }
+            },
+            {
+                "id": "coca_cola",
+                "name": {
+                    "en": "Coca Cola / Zero",
+                    "ar": "كوكاكولا / زيرو",
+                    "he": "קוקה קולה / זירו"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 15
+                }
+            },
+            {
+                "id": "sprite",
+                "name": {
+                    "en": "Sprite / Diet / Fanta",
+                    "ar": "سبرايت / دايت / فانتا",
+                    "he": "ספרייט / דייט / פאנטה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 15
+                }
+            },
+            {
+                "id": "ginger_ale",
+                "name": {
+                    "en": "Ginger Ale / Soda",
+                    "ar": "جنجر أيل / صودا",
+                    "he": "ג’ינג’ר אייל / סודה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 15
+                }
+            },
+            {
+                "id": "fresh_orange_juice",
+                "name": {
+                    "en": "Fresh Orange Juice",
+                    "ar": "عصير طبيعي برتقال",
+                    "he": "מיץ טבעי תפוזים"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 25
+                }
+            },
+            {
+                "id": "fresh_carrot_juice",
+                "name": {
+                    "en": "Fresh Carrot Juice",
+                    "ar": "عصير طبيعي جزر",
+                    "he": "מיץ טבעי גזר"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 20
+                }
+            },
+            {
+                "id": "lemonade",
+                "name": {
+                    "en": "Lemonade",
+                    "ar": "ليمون",
+                    "he": "לימונדה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 16
+                }
+            },
+            {
+                "id": "crushed_lemonade",
+                "name": {
+                    "en": "Crushed Lemonade",
+                    "ar": "ليموناضة بالنعنع",
+                    "he": "לימון גרוס"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 22
+                }
+            },
+            {
+                "id": "milkshake_city_view",
+                "name": {
+                    "en": "Milkshake - City View",
+                    "ar": "ميلك شيك سيتي فيو",
+                    "he": "סיטי וויו מילקשייק"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 43
+                }
+            },
+            {
+                "id": "milkshake_berry_strawberry",
+                "name": {
+                    "en": "Milkshake - Cranberry & Strawberry",
+                    "ar": "ميلك شيك فراوله وتوت بري",
+                    "he": "מילקשייק פירות יער ותות שדה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 43
+                }
+            },
+            {
+                "id": "milkshake_vanilla_chocolate",
+                "name": {
+                    "en": "Milkshake - Vanilla / Chocolate",
+                    "ar": "ميلك شيك فانيلا / شوكولاته",
+                    "he": "מילקשייק וניל / שוקולד"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 30
+                }
+            },
+            {
+                "id": "milkshake_dates_banana_cinnamon",
+                "name": {
+                    "en": "Milkshake - Dates, Banana & Cinnamon",
+                    "ar": "ميلك شيك موز تمر وقرفه",
+                    "he": "מילקשייק תמרים, בננה, קינמון"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 30
+                }
+            },
+            {
+                "id": "ice_strawberry",
+                "name": {
+                    "en": "Smoothie - Ice Strawberry",
+                    "ar": "فراوله مثلجه",
+                    "he": "פרישיק תות שדה"
+                },
+                "description": {
+                    "en": "Orange juice / water",
+                    "ar": "مع عصير (برتقال / ماء)",
+                    "he": "עם (מיץ תפוזים / מים)"
+                },
+                "price": {
+                    "amount": 27
+                }
+            },
+            {
+                "id": "pineapple_smoothie",
+                "name": {
+                    "en": "Smoothie - Pineapple",
+                    "ar": "أناناس",
+                    "he": "אננס"
+                },
+                "description": {
+                    "en": "Orange juice / water",
+                    "ar": "مع عصير (برتقال / ماء)",
+                    "he": "עם (מיץ תפוזים / מים)"
+                },
+                "price": {
+                    "amount": 27
+                }
+            },
+            {
+                "id": "strawberry_mint_smoothie",
+                "name": {
+                    "en": "Smoothie - Strawberry with Mint",
+                    "ar": "فراوله مع نعناع",
+                    "he": "תות שדה נענע"
+                },
+                "description": {
+                    "en": "Orange juice / water",
+                    "ar": "مع عصير (برتقال / ماء)",
+                    "he": "עם (מיץ תפוזים / מים)"
+                },
+                "price": {
+                    "amount": 27
+                }
+            },
+            {
+                "id": "mango_smoothie",
+                "name": {
+                    "en": "Smoothie - Mango",
+                    "ar": "مانجا مثلجه",
+                    "he": "מנגו"
+                },
+                "description": {
+                    "en": "Orange juice / water",
+                    "ar": "مع (عصير البرتقال / ماء)",
+                    "he": "עם (מיץ תפוזים / מים)"
+                },
+                "price": {
+                    "amount": 27
+                }
+            },
+            {
+                "id": "iced_tea",
+                "name": {
+                    "en": "Iced Tea",
+                    "ar": "شاي مثلج",
+                    "he": "אייס תה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 25
+                }
+            },
+            {
+                "id": "iced_cappuccino",
+                "name": {
+                    "en": "Iced Cappuccino",
+                    "ar": "كابوتشينو بارد",
+                    "he": "אייס קפוצינו"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 17
+                }
+            },
+            {
+                "id": "iced_americano",
+                "name": {
+                    "en": "Iced Americano",
+                    "ar": "امریکانو بارد",
+                    "he": "אייס אמריקנו"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 15
+                }
+            },
+            {
+                "id": "espresso",
+                "name": {
+                    "en": "Espresso (Short / Long)",
+                    "ar": "اسبريسو (قصير / طويل)",
+                    "he": "אספרסו קצר/ארוך"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 11
+                }
+            },
+            {
+                "id": "double_espresso",
+                "name": {
+                    "en": "Double Espresso",
+                    "ar": "دبل اسبريسو",
+                    "he": "אספרסו כפול"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 13
+                }
+            },
+            {
+                "id": "sahlab",
+                "name": {
+                    "en": "Sahlab",
+                    "ar": "سحلب",
+                    "he": "סחלב"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 23
+                }
+            },
+            {
+                "id": "latte",
+                "name": {
+                    "en": "Latte",
+                    "ar": "لاتيه",
+                    "he": "קפה לאטה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 16
+                }
+            },
+            {
+                "id": "cappuccino",
+                "name": {
+                    "en": "Cappuccino",
+                    "ar": "كابتشينو",
+                    "he": "קפוצ’ינו"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 17
+                }
+            },
+            {
+                "id": "cappuccino_flavor",
+                "name": {
+                    "en": "Cappuccino (Vanilla / Caramel / Cinnamon)",
+                    "ar": "كابتشينو (كراميل / فانيلا / قرفه)",
+                    "he": "קפוצ’ינו (וניל / קרמל / קינמון)"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 18
+                }
+            },
+            {
+                "id": "americano",
+                "name": {
+                    "en": "Americano",
+                    "ar": "أمريكانو",
+                    "he": "אמריקנו"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 15
+                }
+            },
+            {
+                "id": "nescafe_milk",
+                "name": {
+                    "en": "Nescafe with Milk",
+                    "ar": "نسكافيه مع حليب",
+                    "he": "נסקפה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 16
+                }
+            },
+            {
+                "id": "tea",
+                "name": {
+                    "en": "Tea",
+                    "ar": "شاي",
+                    "he": "תה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 13
+                }
+            },
+            {
+                "id": "tea_walnuts_honey_cinnamon",
+                "name": {
+                    "en": "Tea with Walnuts",
+                    "ar": "شاي مع جوز قرفة وعسل",
+                    "he": "תה אגוזים"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 17
+                }
+            },
+            {
+                "id": "tea_apple_honey_cinnamon",
+                "name": {
+                    "en": "Tea with Apple, Honey & Cinnamon",
+                    "ar": "شاي مع تفاح قرفة وعسل",
+                    "he": "תה תפוחים, דבש וקינמון"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 17
+                }
+            },
+            {
+                "id": "hot_chocolate",
+                "name": {
+                    "en": "Hot Chocolate",
+                    "ar": "شكولاته ساخنة",
+                    "he": "הוט-שוקולד"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 17
+                }
+            },
+            {
+                "id": "arabic_coffee_1",
+                "name": {
+                    "en": "Arabic Coffee (For 1)",
+                    "ar": "قهوه عربيه لشخص",
+                    "he": "קפה ערבי יח’"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 13
+                }
+            },
+            {
+                "id": "arabic_coffee_2",
+                "name": {
+                    "en": "Arabic Coffee (For 2)",
+                    "ar": "قهوه عربيه لشخصين",
+                    "he": "קפה ערבי זוגי"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 22
+                }
+            },
+            {
+                "id": "chai_latte",
+                "name": {
+                    "en": "Chai Latte",
+                    "ar": "شاي لاتيه",
+                    "he": "צאי-לאטה"
+                },
+                "description": {
+                    "en": "Extracted tea served with Indian spices, cinnamon and vanilla",
+                    "ar": "",
+                    "he": "תה הודי חלוט עם תבלינים חלב קינמון ווניל"
+                },
+                "price": {
+                    "amount": 19
+                }
+            },
+            {
+                "id": "affogato",
+                "name": {
+                    "en": "Affogato",
+                    "ar": "اسبريسو مع بوظه",
+                    "he": "אספרסו עם גלידה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 16
+                }
+            },
+            {
+                "id": "mocca",
+                "name": {
+                    "en": "Mocca",
+                    "ar": "موكا",
+                    "he": "מוקה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 19
+                }
+            },
+            {
+                "id": "macchiato",
+                "name": {
+                    "en": "Macchiato",
+                    "ar": "ماكياتو",
+                    "he": "מקיאטו"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 13
+                }
+            }
+        ]
+    },
+    {
+        "id": "hookahs",
+        "time": null,
+        "name": {
+            "en": "Hookahs",
+            "ar": "اراجيل",
+            "he": "נרגילות"
+        },
+        "items": [
+            {
+                "id": "hookah_city_view",
+                "name": {
+                    "en": "City View",
+                    "ar": "سيتي فيو",
+                    "he": "סיטי וויו"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 50
+                }
+            },
+            {
+                "id": "hookah_lemon_mint",
+                "name": {
+                    "en": "Lemon Mint",
+                    "ar": "ليمون ونعنع",
+                    "he": "מנטה לימון"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 50
+                }
+            },
+            {
+                "id": "hookah_two_apples",
+                "name": {
+                    "en": "Two Apples",
+                    "ar": "تفاحتين",
+                    "he": "שני תפוחים"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 50
+                }
+            },
+            {
+                "id": "hookah_two_apples_nakhle",
+                "name": {
+                    "en": "Two Apples Nakhle",
+                    "ar": "تفاحتين نخلة",
+                    "he": "שני תפוחים נכלה"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 66
+                }
+            },
+            {
+                "id": "hookah_watermelon_mint",
+                "name": {
+                    "en": "Watermelon Mint",
+                    "ar": "بطيخ ونعنع",
+                    "he": "מנטה אבטיח"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 50
+                }
+            },
+            {
+                "id": "hookah_blueberry",
+                "name": {
+                    "en": "Blueberry",
+                    "ar": "بلوبري",
+                    "he": "אוכמניות"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 50
+                }
+            },
+            {
+                "id": "hookah_lady_killer",
+                "name": {
+                    "en": "Lady Killer",
+                    "ar": "ليدي كيلر",
+                    "he": "ליידי קילר"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 50
+                }
+            },
+            {
+                "id": "hookah_shami_mix",
+                "name": {
+                    "en": "Shami Mix",
+                    "ar": "خلطة شامية",
+                    "he": "תערובת שאמי"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 50
+                }
+            },
+            {
+                "id": "hookah_love_66",
+                "name": {
+                    "en": "Love 66",
+                    "ar": "Love 66",
+                    "he": "אהבה 66"
+                },
+                "description": {
+                    "en": "",
+                    "ar": "",
+                    "he": ""
+                },
+                "price": {
+                    "amount": 50
+                }
+            }
+        ]
+    }
+]

@@ -1,0 +1,144 @@
+:root {
+    --wp-spacing: 24px
+}
+
+.elementor-page-12235 {
+    background-image: url(../city-view-backg-scaled.webp);
+    background-position: center;
+    background-repeat: repeat;
+    background-size: contain
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    scroll-behavior: auto
+}
+
+* {
+    box-sizing: border-box
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block
+}
+
+a {
+    text-decoration: underline;
+    color: inherit
+}
+
+.wp-site-blocks {
+    margin: 0
+}
+
+.elementor {
+    width: 100%
+}
+
+.elementor-element {
+    margin-bottom: var(--wp-spacing)
+}
+
+.e-con-boxed {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.e-con-inner {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap
+}
+
+.e-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center
+}
+
+.elementor-widget-container {
+    width: 100%
+}
+
+.elementor-widget-image img {
+    width: 100%;
+    height: auto
+}
+
+.elementor-heading-title {
+    text-align: center;
+    color: #333;
+    margin: 20px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 400;
+    font-family: sans-serif
+}
+
+.elementor-size-default {
+    font-size: 1.5em
+}
+
+.elementor-button {
+    background-color: #32373c;
+    border: none;
+    color: #fff;
+    padding: .667em 1.333em;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: inherit;
+    font-weight: inherit;
+    font-family: inherit
+}
+
+.elementor-button:hover {
+    opacity: .8
+}
+
+.elementor-align-center {
+    text-align: center
+}
+
+.elementor-widget-button {
+    width: 100%
+}
+
+.elementor-button-wrapper {
+    text-align: center
+}
+
+a.elementor-button {
+    color: #fff;
+    text-decoration: none
+}
+
+h2.elementor-heading-title {
+    font-size: 2em
+}
+
+@media(max-width:768px) {
+    .elementor-widget-image img {
+        width: 100%
+    }
+
+    .elementor-heading-title {
+        font-size: 1.2em
+    }
+
+    h2.elementor-heading-title {
+        font-size: 1.5em
+    }
+
+    .elementor-button {
+        padding: .5em 1em;
+        font-size: .9em
+    }
+}
